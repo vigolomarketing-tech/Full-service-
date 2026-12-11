@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aire acondicionado, gas, electricidad y plomería | Full Service</title>
+<meta name="claude:search" content="Sitio web de Full Service, un servicio de mantenimiento general para hogares, comercios y edificios en Zona Norte y CABA. Muestra servicios de aire acondicionado, gas, electricidad y plomería, una promo de instalación y un formulario que arma un mensaje de WhatsApp. Estilo azul y amarillo con un aire acondicionado 3D animado. Web de un oficio, landing de presupuestos.">
+<meta name="description" content="Instalación y service de aire acondicionado, gas, electricidad y plomería en Zona Norte y CABA. Matriculados, urgencias 24 hs. Presupuesto sin cargo.">
+<meta name="theme-color" content="#07173f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Full Service | Mantenimiento general en Zona Norte y CABA">
+<meta property="og:description" content="Aire acondicionado, gas, electricidad y plomería. Técnicos matriculados y urgencias 24 hs. Presupuesto sin cargo.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:locale" content="es_AR">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Full Service",
+  "description": "Mantenimiento general a hogares, comercios y edificios: aire acondicionado, gas, electricidad y plomería.",
+  "telephone": "+541153322444",
+  "areaServed": ["Ciudad Autónoma de Buenos Aires", "Zona Norte, Buenos Aires"],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "sameAs": ["https://instagram.com/full_service247"]
+}
+</script>
+</head>
+<body>
+
+<header class="hdr" id="top">
+  <a class="brand" href="#inicio" aria-label="Full Service, inicio">
+    <img src="img/logo.webp" width="44" height="44" alt="Logo de Full Service">
+    <span>Full Service</span>
+  </a>
+  <nav id="nav" aria-label="Principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#aire">Aire</a>
+    <a href="#como">Cómo trabajamos</a>
+    <a href="#zona">Zona</a>
+    <a href="#presupuesto">Presupuesto</a>
+  </nav>
+  <a class="btn btn-wa small" data-wa href="#">WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-copy">
+    <p class="kicker" data-t="negocio.zona"></p>
+    <h1 data-t="textos.heroTitulo"></h1>
+    <p class="lead" data-t="textos.heroSub"></p>
+    <div class="cta-row">
+      <a class="btn btn-yellow" data-wa href="#">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+        <span data-t="textos.heroCta"></span>
+      </a>
+      <a class="btn btn-ghost" href="#promo" data-t="textos.heroCta2"></a>
+    </div>
+    <ul class="chips" id="heroChips"></ul>
+  </div>
+
+  <div class="stage" id="stage" aria-hidden="true">
+    <div class="glow"></div>
+    <div class="ac" id="ac">
+      <div class="face front">
+        <span class="temp">24°</span>
+        <span class="led"></span>
+        <div class="slot"><i class="flap"></i></div>
+      </div>
+      <div class="face top"></div>
+      <div class="face right"></div>
+      <div class="face left"></div>
+      <div class="face bottom"></div>
+    </div>
+    <div class="air" id="air"></div>
+    <div class="snow" id="snow"></div>
+  </div>
+</section>
+
+<!-- CINTA -->
+<div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
+
+<!-- SERVICIOS -->
+<section class="sec light curve-top" id="servicios">
+  <div class="wrap">
+    <p class="kicker dark">Lo que hacemos</p>
+    <h2>Un solo equipo para todo lo que se rompe en casa.</h2>
+    <div class="bento" id="bento"></div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<section class="sec promo curve-both" id="promo">
+  <div class="wrap promo-grid">
+    <div>
+      <p class="kicker">Promoción</p>
+      <h2 id="promoTitulo"></h2>
+      <ul class="checks" id="promoItems"></ul>
+      <a class="btn btn-yellow" id="promoCta" href="#">Quiero la promo por WhatsApp</a>
+    </div>
+    <div class="price-badge" aria-label="Precio de la promoción">
+      <small>Instalación completa</small>
+      <strong id="promoPrecio"></strong>
+      <em>materiales incluidos</em>
+    </div>
+  </div>
+</section>
+
+<!-- AIRE: SINTOMAS -->
+<section class="sec light" id="aire">
+  <div class="wrap">
+    <p class="kicker dark">Service de aire</p>
+    <h2 id="sintTitulo"></h2>
+    <p class="sub" id="sintSub"></p>
+    <div class="sint">
+      <div class="sint-chips" id="sintChips" role="tablist"></div>
+      <div class="sint-card" id="sintCard" aria-live="polite"></div>
+    </div>
+    <ul class="benefits" id="benefits"></ul>
+  </div>
+</section>
+
+<!-- COMO -->
+<section class="sec dark curve-both" id="como">
+  <div class="wrap">
+    <p class="kicker">Cómo trabajamos</p>
+    <h2>Simple, rápido y sin vueltas.</h2>
+    <ol class="steps" id="steps"></ol>
+    <div class="why" id="why"></div>
+  </div>
+</section>
+
+<!-- ZONA -->
+<section class="sec light" id="zona">
+  <div class="wrap zona-grid">
+    <div>
+      <p class="kicker dark">Dónde trabajamos</p>
+      <h2>Zona Norte y CABA, a donde nos necesites.</h2>
+      <p class="sub">Hogares, comercios y edificios. Si no ves tu zona, escribinos igual y lo coordinamos.</p>
+      <ul class="zona-chips" id="zonas"></ul>
+    </div>
+    <div class="urg">
+      <span class="pulse"></span>
+      <strong>Urgencias 24 hs</strong>
+      <p>Pérdida de gas, corte de luz, caño roto. Escribinos y te respondemos rápido.</p>
+      <a class="btn btn-red" data-wa data-msg="¡Hola! Tengo una urgencia y necesito ayuda." href="#">Escribir por una urgencia</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRESUPUESTO -->
+<section class="sec form-sec curve-top" id="presupuesto">
+  <div class="wrap form-grid">
+    <div>
+      <p class="kicker">Presupuesto sin cargo</p>
+      <h2>Contanos qué necesitás y te respondemos por WhatsApp.</h2>
+      <p class="sub">Completás esto y se arma el mensaje solo. Si tenés fotos, las mandás directo por el chat.</p>
+      <ul class="team" id="team"></ul>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>Tu nombre
+        <input name="nombre" autocomplete="name" required placeholder="Ej: Martina">
+      </label>
+      <label>Localidad o barrio
+        <input name="localidad" autocomplete="address-level2" required placeholder="Ej: Olivos">
+      </label>
+      <label>¿Qué necesitás?
+        <select name="servicio" id="servicio"></select>
+      </label>
+      <label>Contanos un poco más
+        <textarea name="detalle" rows="3" placeholder="Ej: quiero instalar un split de 3.000 frigorías"></textarea>
+      </label>
+      <button class="btn btn-yellow" type="submit">Enviar por WhatsApp</button>
+      <p class="err" id="err" role="alert" hidden>Completá tu nombre y localidad para armar el mensaje.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec light" id="faq">
+  <div class="wrap narrow">
+    <p class="kicker dark">Preguntas frecuentes</p>
+    <h2>Lo que más nos preguntan.</h2>
+    <div id="faqList"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="img/logo.webp" width="56" height="56" alt="">
+      <div>
+        <strong>Full Service</strong>
+        <span>Mantenimiento general a hogares y edificios</span>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a id="footTel" href="#"></a>
+      <a id="footIg" href="#" target="_blank" rel="noopener"></a>
+      <span>Zona Norte y CABA · Urgencias 24 hs</span>
+    </div>
+  </div>
+  <p class="credit">© <span id="year"></span> Full Service · Web hecha por <a href="https://vigolowebstudio.com" target="_blank" rel="noopener">Vigolo Web Studio</a></p>
+</footer>
+
+<a class="fab" data-wa href="#" aria-label="Escribinos por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.16l-.3-.18-3.1.82.83-3.03-.2-.31a8.2 8.2 0 1 1 6.97 3.86Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06a6.7 6.7 0 0 1-3.33-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.66.3-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74 1.57.68 2.18.74 2.97.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="i-aire" viewBox="0 0 48 48"><rect x="4" y="9" width="40" height="15" rx="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 29c0 4-3 4-3 8M24 29c0 4-3 4-3 8M36 29c0 4-3 4-3 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="16" r="2" fill="currentColor"/></symbol>
+  <symbol id="i-gas" viewBox="0 0 48 48"><path d="M24 5c2 8 11 12 11 24a11 11 0 0 1-22 0c0-5 3-8 5-11 1 3 2 4 4 4-1-6 0-11 2-17Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-electricidad" viewBox="0 0 48 48"><path d="M27 4 10 27h11l-3 17 20-25H26l1-15Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plomeria" viewBox="0 0 48 48"><path d="M24 5c-6 9-10 14-10 20a10 10 0 0 0 20 0c0-6-4-11-10-20Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M19 27a5 5 0 0 0 5 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
